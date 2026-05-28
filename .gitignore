@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment & secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# Logs (runtime data)
+src/logs/sent.json
+src/logs/failed.json
+src/logs/run-*.log
+*.log
+
+# Resume / personal docs (optional — remove if you want to commit it)
+resume.pdf
+
+# Excel/CSV data (contains personal HR contact data)
+hr_list.xlsx
+hr_list.csv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

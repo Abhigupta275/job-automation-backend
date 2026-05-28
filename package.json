@@ -1,0 +1,31 @@
+{
+  "name": "job-email-automation",
+  "version": "1.0.0",
+  "description": "Production-ready bulk personalized job application email automation using Excel + Nodemailer",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dry-run": "node src/index.js --dry-run",
+    "test-email": "node src/index.js --test",
+    "retry": "node src/index.js --retry",
+    "reset": "node -e \"require('fs').writeFileSync('src/logs/sent.json','[]'); require('fs').writeFileSync('src/logs/failed.json','[]'); console.log('Logs reset.')\""
+  },
+  "keywords": [
+    "nodemailer",
+    "automation",
+    "bulk-email",
+    "job-application",
+    "excel"
+  ],
+  "author": "Abhishek Gupta",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.13",
+    "validator": "^13.12.0",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
